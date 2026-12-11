@@ -1,0 +1,55 @@
+# Esta plantilla de .gitignore debe colocarse en la raíz de tu proyecto de Unity
+
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Carpeta de perfilador de memoria
+/[Mm]emoryCaptures/
+
+# Carpeta de grabaciones (Unity Recorder)
+/[Rr]ecordings/
+
+# Ignorar asset store si no quieres subir paquetes descargados (opcional)
+# /[Aa]ssets/AssetStoreTools*
+
+# Archivos generados por Visual Studio, Rider y VS Code
+.vs/
+.vscode/
+.idea/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D archivos de crash y reportes
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Builds de Unity
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Crashlytics y archivos temporales del sistema operativo
+crashlytics-build.properties
+.DS_Store
+Thumbs.db
